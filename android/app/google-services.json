@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "138295420711",
+    "project_id": "kanto-grade",
+    "storage_bucket": "kanto-grade.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:138295420711:android:3afc05de5834e9d2076b02",
+        "android_client_info": {
+          "package_name": "com.example.kanto"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAHr9e2nd952_NfNXsdDdXcpGiuaCiJCr8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:138295420711:android:65d99412ab4ecad3076b02",
+        "android_client_info": {
+          "package_name": "com.example.kanto_final"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAHr9e2nd952_NfNXsdDdXcpGiuaCiJCr8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
